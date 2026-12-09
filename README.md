@@ -54,4 +54,3 @@ python bandingkan.py
 - Gambar query hanya dikirim sementara ke Python dan tidak disimpan. Fitur gambar koleksi disimpan di kolom JSON `images.features`.
 - Pencarian mengurutkan 10 skor tertinggi. Label: >= 95% Hampir identik, >= 80% Sangat mirip, >= 50% Cukup mirip, selain itu Kurang mirip.
 - Dataset demonstrasi dibuat dengan `node tools/generate_dataset.mjs`: 4 kategori x 3 gambar, ditambah 4 gambar query.
-

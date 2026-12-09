@@ -1,0 +1,3 @@
+@extends('layouts.app')
+@section('title', 'Cari Gambar')
+@section('content')<section class="hero"><div class="small-label">Content-based image retrieval</div><h1 class="h3">Cari Gambar Serupa</h1><p class="text-secondary">Pilih gambar query. Fitur query dihitung sementara, lalu dibandingkan dengan fitur gambar yang sudah tersimpan.</p><form method="post" action="{{ route('images.search') }}" enctype="multipart/form-data">@csrf<div class="mb-3"><label class="form-label" for="query_image">Gambar Query (JPG, JPEG, PNG - maks. 2 MB)</label><input id="query_image" type="file" name="query_image" class="form-control" accept="image/jpeg,image/png" required></div><button class="btn btn-primary">Cari gambar</button></form></section>@endsection

@@ -1,0 +1,74 @@
+[
+  {
+    "file": "senja_01.png",
+    "name": "Senja di Pantai 1",
+    "description": "Matahari terbenam berwarna oranye",
+    "category": "senja"
+  },
+  {
+    "file": "senja_02.png",
+    "name": "Senja di Pantai 2",
+    "description": "Matahari terbenam berwarna oranye",
+    "category": "senja"
+  },
+  {
+    "file": "senja_03.png",
+    "name": "Senja di Pantai 3",
+    "description": "Matahari terbenam berwarna oranye",
+    "category": "senja"
+  },
+  {
+    "file": "laut_01.png",
+    "name": "Laut Biru 1",
+    "description": "Pemandangan laut berwarna biru",
+    "category": "laut"
+  },
+  {
+    "file": "laut_02.png",
+    "name": "Laut Biru 2",
+    "description": "Pemandangan laut berwarna biru",
+    "category": "laut"
+  },
+  {
+    "file": "laut_03.png",
+    "name": "Laut Biru 3",
+    "description": "Pemandangan laut berwarna biru",
+    "category": "laut"
+  },
+  {
+    "file": "hutan_01.png",
+    "name": "Hutan Pinus 1",
+    "description": "Pepohonan hijau di hutan",
+    "category": "hutan"
+  },
+  {
+    "file": "hutan_02.png",
+    "name": "Hutan Pinus 2",
+    "description": "Pepohonan hijau di hutan",
+    "category": "hutan"
+  },
+  {
+    "file": "hutan_03.png",
+    "name": "Hutan Pinus 3",
+    "description": "Pepohonan hijau di hutan",
+    "category": "hutan"
+  },
+  {
+    "file": "bunga_01.png",
+    "name": "Bunga Kuning 1",
+    "description": "Taman bunga matahari",
+    "category": "bunga"
+  },
+  {
+    "file": "bunga_02.png",
+    "name": "Bunga Kuning 2",
+    "description": "Taman bunga matahari",
+    "category": "bunga"
+  },
+  {
+    "file": "bunga_03.png",
+    "name": "Bunga Kuning 3",
+    "description": "Taman bunga matahari",
+    "category": "bunga"
+  }
+]
